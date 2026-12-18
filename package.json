@@ -1,7 +1,7 @@
+
 {
   "name": "mahin-antilink",
-  "version": "1.0.0",
-  "description": "مهین ضد لینک - ربات مدیریت گروه روبیکا",
+  "version": "2.0.0",
   "type": "module",
   "main": "index.js",
   "scripts": {
